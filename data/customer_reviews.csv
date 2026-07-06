@@ -1,0 +1,301 @@
+Review_ID,Customer_ID,Product,Review_Text
+1,CUST1124,Study Desk,"Worst purchase ever, complete waste of money."
+2,CUST1175,Smartwatch,Highly recommend this to everyone.
+3,CUST1080,Bed Frame,"Not what I expected, quite disappointed."
+4,CUST1022,Sneakers,Excellent service and fast delivery.
+5,CUST1193,Sneakers,Superb design and very durable.
+6,CUST1017,Dumbbells,"It stopped working within a week, very bad."
+7,CUST1138,Rice Bag,"Terrible quality, broke after two days."
+8,CUST1122,Rice Bag,Excellent service and fast delivery.
+9,CUST1131,Laptop,"Fantastic experience, five stars!"
+10,CUST1041,Beverages,"It stopped working within a week, very bad."
+11,CUST1003,Spices,Excellent service and fast delivery.
+12,CUST1194,Tennis Racket,"Not what I expected, quite disappointed."
+13,CUST1189,Cap,"Poor packaging, item arrived damaged."
+14,CUST1079,Tablet,"The product is okay, nothing special."
+15,CUST1094,Bookshelf,"It stopped working within a week, very bad."
+16,CUST1150,Spices,"Not what I expected, quite disappointed."
+17,CUST1164,Bed Frame,Excellent service and fast delivery.
+18,CUST1043,Laptop,"It stopped working within a week, very bad."
+19,CUST1041,Smartwatch,"Great value for money, would buy again."
+20,CUST1159,Jeans,"Worst purchase ever, complete waste of money."
+21,CUST1079,Smartwatch,"Absolutely love this product, works perfectly!"
+22,CUST1173,Jeans,"It stopped working within a week, very bad."
+23,CUST1020,Sneakers,Excellent service and fast delivery.
+24,CUST1149,Yoga Mat,Excellent service and fast delivery.
+25,CUST1062,Snack Pack,"Fantastic experience, five stars!"
+26,CUST1051,Laptop,"Worst purchase ever, complete waste of money."
+27,CUST1002,Bed Frame,"Worst purchase ever, complete waste of money."
+28,CUST1154,Jeans,"The product is okay, nothing special."
+29,CUST1014,Yoga Mat,Excellent service and fast delivery.
+30,CUST1071,Office Chair,Highly recommend this to everyone.
+31,CUST1003,T-Shirt,"Absolutely love this product, works perfectly!"
+32,CUST1033,Office Chair,"Not what I expected, quite disappointed."
+33,CUST1098,Study Desk,"Worst purchase ever, complete waste of money."
+34,CUST1079,Smartphone,Superb design and very durable.
+35,CUST1142,Rice Bag,"Absolutely love this product, works perfectly!"
+36,CUST1058,Bed Frame,"Worst purchase ever, complete waste of money."
+37,CUST1111,Bed Frame,Highly recommend this to everyone.
+38,CUST1011,Cap,"Fantastic experience, five stars!"
+39,CUST1031,Beverages,I am extremely happy with this purchase!
+40,CUST1113,Smartwatch,"Not what I expected, quite disappointed."
+41,CUST1060,Office Chair,"Terrible quality, broke after two days."
+42,CUST1173,Tablet,Highly recommend this to everyone.
+43,CUST1182,Laptop,"It stopped working within a week, very bad."
+44,CUST1106,Headphones,"Absolutely love this product, works perfectly!"
+45,CUST1024,Bed Frame,Excellent service and fast delivery.
+46,CUST1140,Spices,Highly recommend this to everyone.
+47,CUST1163,Bookshelf,Highly recommend this to everyone.
+48,CUST1082,Cap,Highly recommend this to everyone.
+49,CUST1079,Jeans,"Not what I expected, quite disappointed."
+50,CUST1145,Football,Highly recommend this to everyone.
+51,CUST1111,Tennis Racket,Highly recommend this to everyone.
+52,CUST1074,Football,"Not what I expected, quite disappointed."
+53,CUST1109,Smartphone,"It stopped working within a week, very bad."
+54,CUST1165,Jeans,"Worst purchase ever, complete waste of money."
+55,CUST1035,Study Desk,"It stopped working within a week, very bad."
+56,CUST1170,Bookshelf,"Poor packaging, item arrived damaged."
+57,CUST1114,Smartphone,Excellent service and fast delivery.
+58,CUST1081,Cricket Bat,I am extremely happy with this purchase!
+59,CUST1030,Office Chair,Superb design and very durable.
+60,CUST1082,Sneakers,"Fantastic experience, five stars!"
+61,CUST1156,Cooking Oil,"Terrible quality, broke after two days."
+62,CUST1049,Smartwatch,"Average product, does the job."
+63,CUST1192,Tablet,I am extremely happy with this purchase!
+64,CUST1070,T-Shirt,"Fantastic experience, five stars!"
+65,CUST1105,Beverages,Superb design and very durable.
+66,CUST1130,Bookshelf,"It stopped working within a week, very bad."
+67,CUST1170,Sofa,"Great value for money, would buy again."
+68,CUST1139,Smartwatch,I am extremely happy with this purchase!
+69,CUST1024,Jacket,"The product is okay, nothing special."
+70,CUST1047,Snack Pack,"Absolutely love this product, works perfectly!"
+71,CUST1043,Laptop,"Worst purchase ever, complete waste of money."
+72,CUST1077,Snack Pack,"Worst purchase ever, complete waste of money."
+73,CUST1160,Spices,I am extremely happy with this purchase!
+74,CUST1142,T-Shirt,"Not what I expected, quite disappointed."
+75,CUST1142,Cricket Bat,"Fantastic experience, five stars!"
+76,CUST1047,Cap,Decent product but overpriced.
+77,CUST1086,T-Shirt,"Terrible quality, broke after two days."
+78,CUST1059,Rice Bag,"Poor packaging, item arrived damaged."
+79,CUST1014,T-Shirt,"It stopped working within a week, very bad."
+80,CUST1039,Sofa,"The product is okay, nothing special."
+81,CUST1010,Cooking Oil,"Absolutely love this product, works perfectly!"
+82,CUST1061,T-Shirt,"Worst purchase ever, complete waste of money."
+83,CUST1135,Beverages,"Average product, does the job."
+84,CUST1131,Tablet,"Great value for money, would buy again."
+85,CUST1023,Sofa,"Absolutely love this product, works perfectly!"
+86,CUST1173,Tablet,I am extremely happy with this purchase!
+87,CUST1077,Study Desk,Highly recommend this to everyone.
+88,CUST1085,Rice Bag,Excellent service and fast delivery.
+89,CUST1163,Jacket,"Fantastic experience, five stars!"
+90,CUST1007,Study Desk,"Poor packaging, item arrived damaged."
+91,CUST1170,Cooking Oil,"The product is okay, nothing special."
+92,CUST1173,Smartphone,"Not what I expected, quite disappointed."
+93,CUST1116,Bookshelf,"The product is okay, nothing special."
+94,CUST1148,Cap,Excellent service and fast delivery.
+95,CUST1101,Cooking Oil,Superb design and very durable.
+96,CUST1146,Smartwatch,"Worst purchase ever, complete waste of money."
+97,CUST1082,Sneakers,I am extremely happy with this purchase!
+98,CUST1030,Jacket,Decent product but overpriced.
+99,CUST1149,Smartwatch,"Worst purchase ever, complete waste of money."
+100,CUST1137,T-Shirt,"Great value for money, would buy again."
+101,CUST1163,Headphones,Decent product but overpriced.
+102,CUST1067,Yoga Mat,Excellent service and fast delivery.
+103,CUST1195,Cap,"The product is okay, nothing special."
+104,CUST1118,Smartwatch,Highly recommend this to everyone.
+105,CUST1166,Headphones,"Worst purchase ever, complete waste of money."
+106,CUST1043,Cap,"Great value for money, would buy again."
+107,CUST1159,Bookshelf,"It stopped working within a week, very bad."
+108,CUST1190,Office Chair,I am extremely happy with this purchase!
+109,CUST1026,Headphones,Highly recommend this to everyone.
+110,CUST1132,Sofa,Superb design and very durable.
+111,CUST1111,Football,"Average product, does the job."
+112,CUST1017,Jacket,"Poor packaging, item arrived damaged."
+113,CUST1088,Bed Frame,"It stopped working within a week, very bad."
+114,CUST1009,Office Chair,"Average product, does the job."
+115,CUST1131,Smartwatch,"Terrible quality, broke after two days."
+116,CUST1082,Laptop,"Not what I expected, quite disappointed."
+117,CUST1171,Smartphone,Highly recommend this to everyone.
+118,CUST1030,Rice Bag,"Terrible quality, broke after two days."
+119,CUST1185,Smartphone,"Not what I expected, quite disappointed."
+120,CUST1197,Yoga Mat,"Worst purchase ever, complete waste of money."
+121,CUST1174,Spices,Highly recommend this to everyone.
+122,CUST1100,Sneakers,"Poor packaging, item arrived damaged."
+123,CUST1043,Beverages,"Absolutely love this product, works perfectly!"
+124,CUST1087,Study Desk,"Fantastic experience, five stars!"
+125,CUST1168,Sneakers,I am extremely happy with this purchase!
+126,CUST1142,Jeans,Excellent service and fast delivery.
+127,CUST1022,Jacket,"Average product, does the job."
+128,CUST1087,Study Desk,"Fantastic experience, five stars!"
+129,CUST1192,Bed Frame,"It stopped working within a week, very bad."
+130,CUST1101,Cap,Decent product but overpriced.
+131,CUST1008,Jacket,"Worst purchase ever, complete waste of money."
+132,CUST1160,Sofa,"Great value for money, would buy again."
+133,CUST1072,Spices,Decent product but overpriced.
+134,CUST1152,Cap,Superb design and very durable.
+135,CUST1070,Tablet,"Average product, does the job."
+136,CUST1019,Cooking Oil,"The product is okay, nothing special."
+137,CUST1089,Beverages,Highly recommend this to everyone.
+138,CUST1164,Rice Bag,"Great value for money, would buy again."
+139,CUST1106,Tennis Racket,Highly recommend this to everyone.
+140,CUST1146,Cricket Bat,Superb design and very durable.
+141,CUST1173,Rice Bag,Superb design and very durable.
+142,CUST1197,Smartwatch,Decent product but overpriced.
+143,CUST1052,Cooking Oil,"Terrible quality, broke after two days."
+144,CUST1030,T-Shirt,"Not what I expected, quite disappointed."
+145,CUST1005,Study Desk,"Absolutely love this product, works perfectly!"
+146,CUST1095,Bookshelf,Highly recommend this to everyone.
+147,CUST1032,Tennis Racket,Decent product but overpriced.
+148,CUST1171,Cap,"Worst purchase ever, complete waste of money."
+149,CUST1026,Football,Decent product but overpriced.
+150,CUST1092,Sofa,"Fantastic experience, five stars!"
+151,CUST1001,Cap,Decent product but overpriced.
+152,CUST1026,Study Desk,"Poor packaging, item arrived damaged."
+153,CUST1140,Yoga Mat,"Absolutely love this product, works perfectly!"
+154,CUST1074,Bed Frame,"Average product, does the job."
+155,CUST1032,Sneakers,Excellent service and fast delivery.
+156,CUST1125,Bookshelf,"Absolutely love this product, works perfectly!"
+157,CUST1134,Smartphone,"Worst purchase ever, complete waste of money."
+158,CUST1134,Sofa,"The product is okay, nothing special."
+159,CUST1054,Study Desk,"Not what I expected, quite disappointed."
+160,CUST1145,Jacket,"Poor packaging, item arrived damaged."
+161,CUST1077,Bookshelf,Excellent service and fast delivery.
+162,CUST1013,Cricket Bat,"Absolutely love this product, works perfectly!"
+163,CUST1056,Sneakers,I am extremely happy with this purchase!
+164,CUST1090,Dumbbells,Excellent service and fast delivery.
+165,CUST1169,Office Chair,Highly recommend this to everyone.
+166,CUST1105,T-Shirt,I am extremely happy with this purchase!
+167,CUST1031,Dumbbells,"The product is okay, nothing special."
+168,CUST1073,Sneakers,"Not what I expected, quite disappointed."
+169,CUST1194,Study Desk,"It stopped working within a week, very bad."
+170,CUST1033,Study Desk,"Absolutely love this product, works perfectly!"
+171,CUST1076,Cricket Bat,Decent product but overpriced.
+172,CUST1072,Jacket,Decent product but overpriced.
+173,CUST1076,Cooking Oil,Superb design and very durable.
+174,CUST1072,Bookshelf,"Not what I expected, quite disappointed."
+175,CUST1029,Study Desk,"Absolutely love this product, works perfectly!"
+176,CUST1102,Office Chair,Excellent service and fast delivery.
+177,CUST1103,Laptop,"Absolutely love this product, works perfectly!"
+178,CUST1030,Headphones,"It stopped working within a week, very bad."
+179,CUST1071,Rice Bag,Superb design and very durable.
+180,CUST1157,Study Desk,Excellent service and fast delivery.
+181,CUST1014,Dumbbells,"Terrible quality, broke after two days."
+182,CUST1055,Smartphone,I am extremely happy with this purchase!
+183,CUST1063,Smartwatch,"Poor packaging, item arrived damaged."
+184,CUST1067,Cap,"It stopped working within a week, very bad."
+185,CUST1080,Cricket Bat,"Worst purchase ever, complete waste of money."
+186,CUST1096,Snack Pack,Highly recommend this to everyone.
+187,CUST1036,Yoga Mat,"Terrible quality, broke after two days."
+188,CUST1191,Yoga Mat,"Worst purchase ever, complete waste of money."
+189,CUST1116,Sofa,"Terrible quality, broke after two days."
+190,CUST1131,Smartphone,Superb design and very durable.
+191,CUST1123,Laptop,"Average product, does the job."
+192,CUST1043,Jacket,"Fantastic experience, five stars!"
+193,CUST1036,Headphones,Highly recommend this to everyone.
+194,CUST1186,Tablet,"Absolutely love this product, works perfectly!"
+195,CUST1178,T-Shirt,Superb design and very durable.
+196,CUST1177,Snack Pack,"Average product, does the job."
+197,CUST1100,Cricket Bat,"Absolutely love this product, works perfectly!"
+198,CUST1108,Office Chair,Superb design and very durable.
+199,CUST1085,Sneakers,Decent product but overpriced.
+200,CUST1054,Sneakers,"Not what I expected, quite disappointed."
+201,CUST1145,Laptop,Highly recommend this to everyone.
+202,CUST1117,Sofa,I am extremely happy with this purchase!
+203,CUST1116,Snack Pack,"Absolutely love this product, works perfectly!"
+204,CUST1163,Rice Bag,"Worst purchase ever, complete waste of money."
+205,CUST1072,Bookshelf,"Average product, does the job."
+206,CUST1134,Bed Frame,Superb design and very durable.
+207,CUST1109,Jeans,Decent product but overpriced.
+208,CUST1056,Smartphone,Highly recommend this to everyone.
+209,CUST1026,Sneakers,"Worst purchase ever, complete waste of money."
+210,CUST1060,Jacket,Excellent service and fast delivery.
+211,CUST1099,Laptop,"Absolutely love this product, works perfectly!"
+212,CUST1034,Cooking Oil,Superb design and very durable.
+213,CUST1194,Bed Frame,"Terrible quality, broke after two days."
+214,CUST1003,Sneakers,"Poor packaging, item arrived damaged."
+215,CUST1173,Jacket,"Poor packaging, item arrived damaged."
+216,CUST1188,Tablet,"Terrible quality, broke after two days."
+217,CUST1161,T-Shirt,"The product is okay, nothing special."
+218,CUST1132,Sofa,"Not what I expected, quite disappointed."
+219,CUST1148,Cooking Oil,Highly recommend this to everyone.
+220,CUST1081,Headphones,Excellent service and fast delivery.
+221,CUST1187,Cricket Bat,"Not what I expected, quite disappointed."
+222,CUST1175,Beverages,"Average product, does the job."
+223,CUST1144,Football,"Worst purchase ever, complete waste of money."
+224,CUST1067,Bed Frame,"Great value for money, would buy again."
+225,CUST1087,Sofa,"It stopped working within a week, very bad."
+226,CUST1160,Cap,Decent product but overpriced.
+227,CUST1014,T-Shirt,Highly recommend this to everyone.
+228,CUST1009,Tennis Racket,"Worst purchase ever, complete waste of money."
+229,CUST1160,Study Desk,Excellent service and fast delivery.
+230,CUST1124,Yoga Mat,Highly recommend this to everyone.
+231,CUST1056,Bookshelf,"The product is okay, nothing special."
+232,CUST1167,Sneakers,"Not what I expected, quite disappointed."
+233,CUST1055,Cap,"Worst purchase ever, complete waste of money."
+234,CUST1115,Bookshelf,"Poor packaging, item arrived damaged."
+235,CUST1170,Smartphone,"Average product, does the job."
+236,CUST1133,Yoga Mat,I am extremely happy with this purchase!
+237,CUST1064,Headphones,"Fantastic experience, five stars!"
+238,CUST1164,Jeans,"Worst purchase ever, complete waste of money."
+239,CUST1032,Sofa,Excellent service and fast delivery.
+240,CUST1091,Beverages,"Worst purchase ever, complete waste of money."
+241,CUST1153,Rice Bag,Superb design and very durable.
+242,CUST1178,Study Desk,"Worst purchase ever, complete waste of money."
+243,CUST1163,Bed Frame,"Average product, does the job."
+244,CUST1192,Cooking Oil,Excellent service and fast delivery.
+245,CUST1172,Sofa,Excellent service and fast delivery.
+246,CUST1086,Laptop,"Terrible quality, broke after two days."
+247,CUST1062,T-Shirt,Highly recommend this to everyone.
+248,CUST1099,Sofa,Excellent service and fast delivery.
+249,CUST1007,Smartphone,"Worst purchase ever, complete waste of money."
+250,CUST1048,T-Shirt,Decent product but overpriced.
+251,CUST1024,Headphones,"It stopped working within a week, very bad."
+252,CUST1113,Spices,"Not what I expected, quite disappointed."
+253,CUST1098,Smartphone,Excellent service and fast delivery.
+254,CUST1196,Jacket,Highly recommend this to everyone.
+255,CUST1007,Rice Bag,Decent product but overpriced.
+256,CUST1081,Tennis Racket,I am extremely happy with this purchase!
+257,CUST1175,Laptop,Superb design and very durable.
+258,CUST1123,Cricket Bat,"Terrible quality, broke after two days."
+259,CUST1100,Cap,"Fantastic experience, five stars!"
+260,CUST1156,Headphones,"Worst purchase ever, complete waste of money."
+261,CUST1099,T-Shirt,"Poor packaging, item arrived damaged."
+262,CUST1139,Cap,"The product is okay, nothing special."
+263,CUST1121,Dumbbells,"Absolutely love this product, works perfectly!"
+264,CUST1145,Sneakers,"It stopped working within a week, very bad."
+265,CUST1055,Study Desk,I am extremely happy with this purchase!
+266,CUST1104,Smartphone,Superb design and very durable.
+267,CUST1181,Laptop,"Not what I expected, quite disappointed."
+268,CUST1030,Smartphone,"Worst purchase ever, complete waste of money."
+269,CUST1143,Football,"Not what I expected, quite disappointed."
+270,CUST1180,Cooking Oil,"It stopped working within a week, very bad."
+271,CUST1003,Headphones,"Average product, does the job."
+272,CUST1179,Headphones,Highly recommend this to everyone.
+273,CUST1142,Spices,Superb design and very durable.
+274,CUST1171,Cricket Bat,"It stopped working within a week, very bad."
+275,CUST1046,T-Shirt,"Absolutely love this product, works perfectly!"
+276,CUST1180,Dumbbells,"Poor packaging, item arrived damaged."
+277,CUST1030,Jeans,"Not what I expected, quite disappointed."
+278,CUST1157,Snack Pack,"It stopped working within a week, very bad."
+279,CUST1062,Rice Bag,"Great value for money, would buy again."
+280,CUST1189,Sofa,"Fantastic experience, five stars!"
+281,CUST1038,Beverages,Excellent service and fast delivery.
+282,CUST1114,Bed Frame,"Not what I expected, quite disappointed."
+283,CUST1139,Bookshelf,"Fantastic experience, five stars!"
+284,CUST1130,Beverages,"Poor packaging, item arrived damaged."
+285,CUST1138,Bookshelf,I am extremely happy with this purchase!
+286,CUST1108,Yoga Mat,"Worst purchase ever, complete waste of money."
+287,CUST1137,Snack Pack,Highly recommend this to everyone.
+288,CUST1166,T-Shirt,I am extremely happy with this purchase!
+289,CUST1130,Study Desk,"It stopped working within a week, very bad."
+290,CUST1131,Bookshelf,Superb design and very durable.
+291,CUST1101,Jacket,Highly recommend this to everyone.
+292,CUST1034,Office Chair,"The product is okay, nothing special."
+293,CUST1050,T-Shirt,"Not what I expected, quite disappointed."
+294,CUST1110,Smartphone,Decent product but overpriced.
+295,CUST1176,Smartphone,"Worst purchase ever, complete waste of money."
+296,CUST1025,Rice Bag,Excellent service and fast delivery.
+297,CUST1175,Tennis Racket,"Great value for money, would buy again."
+298,CUST1110,Tablet,"Terrible quality, broke after two days."
+299,CUST1154,Yoga Mat,I am extremely happy with this purchase!
+300,CUST1055,Smartwatch,"Terrible quality, broke after two days."
