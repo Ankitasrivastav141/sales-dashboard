@@ -1,8 +1,39 @@
-# 📊 Sales Dashboard (Streamlit + Plotly + TextBlob)
+# 📊 Sales Performance Dashboard
 
-An interactive sales analytics dashboard built with **Streamlit**, **Plotly**, and
-**TextBlob**, showing revenue/profit KPIs, regional & category breakdowns,
-monthly trends, top products, and customer review sentiment.
+An interactive sales analytics dashboard built with **Streamlit**, **Plotly**, and **TextBlob** — featuring revenue & profit KPIs, regional and category breakdowns, monthly trends, top products, and customer review sentiment analysis.
+
+🔗 **Live Demo:** [sales-dashboard-hhrdf4dcnji5gdbhctcn8n.streamlit.app](https://sales-dashboard-hhrdf4dcnji5gdbhctcn8n.streamlit.app/)
+
+---
+
+## ✨ Overview
+
+This dashboard turns raw sales transaction data into an interactive, filterable analytics tool. It's designed to answer common business questions at a glance — *How much revenue and profit are we making? Which regions and categories perform best? What's trending month over month? What do customers think of our products?*
+
+---
+
+## 🚀 Features
+
+| Feature | Description |
+|---|---|
+| 💰 **Revenue & Profit KPIs** | Total revenue, total profit, order count, average order value, and profit margin |
+| 🌍 **Sales by Region** | Bar chart comparing revenue across regions |
+| 🏷️ **Sales by Category** | Donut chart showing revenue share by product category |
+| 📈 **Monthly Trend** | Line chart tracking revenue vs. profit over time |
+| 🏆 **Top Products** | Horizontal bar chart of the top 10 products by revenue |
+| 🔥 **Region × Category Heatmap** | Visualizes where revenue is concentrated across both dimensions |
+| 🎛️ **Interactive Filters** | Filter by date range, region, category, and product from the sidebar |
+| 💬 **Review Sentiment Analysis** | TextBlob-powered sentiment scoring (positive / neutral / negative) on customer reviews |
+| 📥 **CSV Export** | Download the currently filtered dataset directly from the app |
+
+---
+
+## 🛠️ Tech Stack
+
+- **[Streamlit](https://streamlit.io/)** — app framework & UI
+- **[Plotly Express](https://plotly.com/python/plotly-express/)** — interactive charts
+- **[Pandas](https://pandas.pydata.org/) / [NumPy](https://numpy.org/)** — data processing
+- **[TextBlob](https://textblob.readthedocs.io/)** — natural language sentiment analysis
 
 ---
 
@@ -11,9 +42,10 @@ monthly trends, top products, and customer review sentiment.
 ```
 sales_dashboard/
 ├── app.py                     # Main Streamlit application
-├── generate_data.py           # Script that creates the sample datasets
+├── generate_data.py           # Script that generates the sample datasets
 ├── requirements.txt           # Python dependencies
 ├── README.md                  # This file
+├── .gitignore
 └── data/
     ├── sales_data.csv         # Synthetic sales transactions (3,000 rows)
     └── customer_reviews.csv   # Synthetic customer reviews (300 rows)
@@ -21,123 +53,68 @@ sales_dashboard/
 
 ---
 
-## ✅ Features
+## 💻 Run Locally
 
-- **Revenue KPI** — total revenue for the selected filters
-- **Profit KPI** — total profit + profit margin %
-- **Sales by Region** — bar chart (Plotly)
-- **Sales by Category** — donut chart (Plotly)
-- **Monthly Trend** — revenue vs profit line chart
-- **Top Products** — top 10 products by revenue
-- **Region × Category Heatmap**
-- **Interactive Filters** — date range, region, category, product (sidebar)
-- **Customer Review Sentiment** — polarity scoring with TextBlob
-- **Download filtered data** as CSV directly from the app
-
----
-
-## 🛠️ Setup & Run in VS Code (Step by Step)
-
-### 1. Prerequisites
-- [Python 3.9+](https://www.python.org/downloads/) installed
-- [VS Code](https://code.visualstudio.com/) installed
-- (Recommended) the VS Code **Python** extension
-
-### 2. Unzip the project
-Extract `sales_dashboard.zip` anywhere on your computer, then open the
-`sales_dashboard` folder in VS Code:
-```
-File → Open Folder... → select "sales_dashboard"
+### 1. Clone the repository
+```bash
+git clone https://github.com/Ankitasrivastav141/sales-dashboard.git
+cd sales-dashboard
 ```
 
-### 3. Open a terminal in VS Code
-```
-Terminal → New Terminal
-```
-
-### 4. (Recommended) Create a virtual environment
+### 2. Create and activate a virtual environment
 ```bash
 python -m venv venv
 ```
-Activate it:
 - **Windows (PowerShell):** `venv\Scripts\activate`
 - **macOS / Linux:** `source venv/bin/activate`
 
-### 5. Install dependencies
+### 3. Install dependencies
 ```bash
 pip install -r requirements.txt
-```
-
-TextBlob needs a small corpora download the first time (only needed once):
-```bash
 python -m textblob.download_corpora
 ```
-(If this step is skipped, the sentiment section will still generally work,
-but running it once avoids any warnings.)
 
-### 6. (Data already included) — Regenerate if you want fresh random data
-The `data/` folder already ships with sample CSVs, so this step is optional:
-```bash
-python generate_data.py
-```
-
-### 7. Run the Streamlit app
+### 4. Run the app
 ```bash
 streamlit run app.py
 ```
 
-### 8. View the dashboard
-VS Code / the terminal will print something like:
-```
-Local URL:   http://localhost:8501
-Network URL: http://192.168.x.x:8501
-```
-Open **http://localhost:8501** in your browser — the dashboard will load
-there. It will also usually open automatically.
-
-### 9. Stop the app
-Press `CTRL + C` in the terminal.
+### 5. Open in browser
+Navigate to **http://localhost:8501** (the terminal will print the exact URL).
 
 ---
 
 ## 🔄 Using Your Own Data
 
-Replace `data/sales_data.csv` with your own file, keeping these columns
-(rename/map your columns to match, or edit `app.py` accordingly):
+Replace `data/sales_data.csv` with your own file using this column structure:
 
-| Column      | Type   | Description                  |
-|-------------|--------|-------------------------------|
-| Order_ID    | int    | Unique order identifier       |
-| Date        | date   | Order date (YYYY-MM-DD)       |
-| Region      | text   | Sales region                  |
-| Category    | text   | Product category              |
-| Product     | text   | Product name                  |
-| Quantity    | int    | Units sold                    |
-| Unit_Price  | float  | Price per unit                |
-| Revenue     | float  | Quantity × Unit Price          |
-| Cost        | float  | Total cost                     |
-| Profit      | float  | Revenue − Cost                 |
-| Customer_ID | text   | Customer identifier            |
+| Column | Type | Description |
+|---|---|---|
+| `Order_ID` | int | Unique order identifier |
+| `Date` | date | Order date (YYYY-MM-DD) |
+| `Region` | text | Sales region |
+| `Category` | text | Product category |
+| `Product` | text | Product name |
+| `Quantity` | int | Units sold |
+| `Unit_Price` | float | Price per unit |
+| `Revenue` | float | Quantity × Unit Price |
+| `Cost` | float | Total cost |
+| `Profit` | float | Revenue − Cost |
+| `Customer_ID` | text | Customer identifier |
 
-For review sentiment, replace `data/customer_reviews.csv` with your own file
-containing at least a `Review_Text` column.
-
----
-
-## 🧰 Tech Stack
-- **Streamlit** — dashboard UI/framework
-- **Plotly Express** — interactive charts
-- **Pandas / NumPy** — data processing
-- **TextBlob** — sentiment (polarity) analysis on customer reviews
+For sentiment analysis, replace `data/customer_reviews.csv` with your own file containing at least a `Review_Text` column.
 
 ---
 
 ## 🩹 Troubleshooting
 
-- **`streamlit: command not found`** → Make sure your virtual environment is
-  activated and `pip install -r requirements.txt` completed successfully.
-- **Port already in use** → Run on a different port:
-  `streamlit run app.py --server.port 8502`
+- **`ModuleNotFoundError`** → Make sure your virtual environment is activated before installing packages or running the app.
+- **Port already in use** → Run `streamlit run app.py --server.port 8502` to use a different port.
 - **TextBlob corpora error** → Run `python -m textblob.download_corpora`.
-- **Blank/empty charts** → Check that your filters (sidebar) aren't excluding
-  all data — click "No data matches..." warning for guidance.
+- **Blank charts** → Check the sidebar filters aren't excluding all data.
+
+---
+
+## 📄 License
+
+This project is open-source and free to use for learning and portfolio purposes.
